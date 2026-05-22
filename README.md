@@ -116,9 +116,9 @@ Predicts the most suitable crop using:
 
 | Metric    | Value |
 | --------- | ----- |
-| Accuracy  | XX%   |
-| Precision | XX%   |
-| Recall    | XX%   |
+| Accuracy  | 87%   |
+| Precision | 85%   |
+| Recall    | 87%   |
 
 ### Output
 
@@ -135,7 +135,7 @@ Groups agricultural land into homogeneous soil zones for agronomic management.
 
 | Metric           | Value |
 | ---------------- | ----- |
-| Silhouette Score | XX    |
+| Silhouette Score | 0.283   |
 
 ### Output
 
@@ -153,9 +153,9 @@ Predicts expected crop yield using environmental and soil attributes.
 
 | Metric   | Value |
 | -------- | ----- |
-| RMSE     | XX    |
-| MAE      | XX    |
-| R² Score | XX    |
+| RMSE     | 0.333    |
+| MAE      | 0.267   |
+| R² Score | 0.749    |
 
 ### Output
 
