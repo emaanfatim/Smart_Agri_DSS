@@ -1,0 +1,50 @@
+{
+  "classification": {
+    "accuracy": 0.8704545454545455,
+    "precision": 0.857339242947241,
+    "recall": 0.8704545454545455,
+    "f1": 0.8521005173162866
+  },
+  "clustering": {
+    "silhouette_score": 0.28300970258465064,
+    "n_clusters": 5
+  },
+  "regression": {
+    "RMSE": 0.3334216561805421,
+    "MAE": 0.26656634842327054,
+    "R2": 0.7492573342082594
+  },
+  "class_names": [
+    "apple",
+    "banana",
+    "blackgram",
+    "chickpea",
+    "coconut",
+    "coffee",
+    "cotton",
+    "grapes",
+    "jute",
+    "kidneybeans",
+    "lentil",
+    "maize",
+    "mango",
+    "mothbeans",
+    "mungbean",
+    "muskmelon",
+    "orange",
+    "papaya",
+    "pigeonpeas",
+    "pomegranate",
+    "rice",
+    "watermelon"
+  ],
+  "feature_names": [
+    "N",
+    "P",
+    "K",
+    "temp",
+    "hum",
+    "ph",
+    "rain"
+  ]
+}
